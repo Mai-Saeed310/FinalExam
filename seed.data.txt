@@ -1,0 +1,31 @@
+
+1- SignUp 
+{
+    "fullName": "mai saeed",
+    "email": "sydmy188@gmail.com",
+    "password": "123456"
+}
+
+====================================================================
+
+2- SignIn 
+{
+    "email": "sydmy188@gmail.com",
+    "password": "123456"
+}
+
+====================================================================
+
+3- deposite or withdraw 
+
+{
+    "amount": 50
+}
+
+{
+    "amount": 0
+}
+
+{
+    "amount": -1
+}
